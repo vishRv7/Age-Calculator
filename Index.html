@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Age Calculator Tool</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🎂 Age Calculator</h1>
+
+    <input type="date" id="dob">
+
+    <div class="buttons">
+        <button class="calculate" onclick="calculateAge()">Calculate</button>
+        <button class="reset" onclick="resetForm()">Reset</button>
+    </div>
+
+    <div class="result" id="resultBox">
+        <h2>Your Age</h2>
+        <p id="result"></p>
+    </div>
+
+    <div class="info">
+        <p><strong>Ravindra Vishwakarma</strong></p>
+        <p>rjv207207@gmail.com</p>
+
+        <a class="digital-btn"
+           href="https://digitalheroesco.com"
+           target="_blank">
+           Built for Digital Heroes
+        </a>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
